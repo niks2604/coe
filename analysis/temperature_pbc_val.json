@@ -1,0 +1,178 @@
+{
+  "domain": "pbc_val",
+  "scope": "Fitted on pbc_val only. NOT applied to pbc_test or to any target domain: that would be a target-domain number produced outside the one ledgered evaluation (CLAUDE.md sec 3, sec 5).",
+  "ece_bins": 15,
+  "checkpoints": [
+    {
+      "file": "baseline_seed0_pbc_val.npz",
+      "run_id": "baseline",
+      "seed": 0,
+      "model_type": "baseline",
+      "class_logits_mode": "none",
+      "n": 1030,
+      "temperature": 2.0742749101353706,
+      "at_search_bound": false,
+      "ece_before": 0.003940967101495209,
+      "ece_after": 0.003477313333344655,
+      "nll_before": 0.03703421354293823,
+      "nll_after": 0.02319856360554695,
+      "checkpoint_sha256": "79de1c4cb406dba50b3771019c24dcd7c625396651df8f52a9d8797786a1b6fd",
+      "git": {
+        "commit": "6bc151486289014c053b7994ad0979ffc4036c39",
+        "dirty": false
+      }
+    },
+    {
+      "file": "baseline_seed1_pbc_val.npz",
+      "run_id": "baseline",
+      "seed": 1,
+      "model_type": "baseline",
+      "class_logits_mode": "none",
+      "n": 1030,
+      "temperature": 2.139819740479239,
+      "at_search_bound": false,
+      "ece_before": 0.003429214410411466,
+      "ece_after": 0.004253256263084776,
+      "nll_before": 0.045920271426439285,
+      "nll_after": 0.028554115444421768,
+      "checkpoint_sha256": "40e06e74d20940e02cb941576cd3b95ad5e2ef18a4fe522a50a81d0a8b832c2e",
+      "git": {
+        "commit": "6bc151486289014c053b7994ad0979ffc4036c39",
+        "dirty": true
+      }
+    },
+    {
+      "file": "baseline_seed2_pbc_val.npz",
+      "run_id": "baseline",
+      "seed": 2,
+      "model_type": "baseline",
+      "class_logits_mode": "none",
+      "n": 1030,
+      "temperature": 2.0392543394904186,
+      "at_search_bound": false,
+      "ece_before": 0.0036758562314856773,
+      "ece_after": 0.0037796448735357034,
+      "nll_before": 0.041719499975442886,
+      "nll_after": 0.026207735762000084,
+      "checkpoint_sha256": "d8341cba0adc061b5318878807929091ba79612fd81f964c684c53e25f7a92a7",
+      "git": {
+        "commit": "6bc151486289014c053b7994ad0979ffc4036c39",
+        "dirty": true
+      }
+    },
+    {
+      "file": "bottleneck_seed0_pbc_val.npz",
+      "run_id": "bottleneck",
+      "seed": 0,
+      "model_type": "bottleneck",
+      "class_logits_mode": "soft",
+      "n": 1030,
+      "temperature": 0.41962977636852283,
+      "at_search_bound": false,
+      "ece_before": 0.08796975375379172,
+      "ece_after": 0.006118098364292989,
+      "nll_before": 0.11695939302444458,
+      "nll_after": 0.03411334753036499,
+      "checkpoint_sha256": "6c539cd6f1b946f9e4f4925e60942e473c12a47aca1eb5c94f667e4e5f91a926",
+      "git": {
+        "commit": "6bc151486289014c053b7994ad0979ffc4036c39",
+        "dirty": true
+      }
+    },
+    {
+      "file": "bottleneck_seed1_pbc_val.npz",
+      "run_id": "bottleneck",
+      "seed": 1,
+      "model_type": "bottleneck",
+      "class_logits_mode": "soft",
+      "n": 1030,
+      "temperature": 0.41117811269526117,
+      "at_search_bound": false,
+      "ece_before": 0.08647503384108686,
+      "ece_after": 0.004020458170511207,
+      "nll_before": 0.11456005275249481,
+      "nll_after": 0.03239935636520386,
+      "checkpoint_sha256": "b1abb3d45446fcd28752107420d6e212475e73181881719cc545a7c6544d4d62",
+      "git": {
+        "commit": "6bc151486289014c053b7994ad0979ffc4036c39",
+        "dirty": true
+      }
+    },
+    {
+      "file": "bottleneck_seed2_pbc_val.npz",
+      "run_id": "bottleneck",
+      "seed": 2,
+      "model_type": "bottleneck",
+      "class_logits_mode": "soft",
+      "n": 1030,
+      "temperature": 0.40904293228987926,
+      "at_search_bound": false,
+      "ece_before": 0.09152695840423548,
+      "ece_after": 0.005589038075752619,
+      "nll_before": 0.11760208010673523,
+      "nll_after": 0.03296315297484398,
+      "checkpoint_sha256": "3275a3b3a5c8b489d02e31951a1e76abf1f9368b24f359975de4127f36184b13",
+      "git": {
+        "commit": "6bc151486289014c053b7994ad0979ffc4036c39",
+        "dirty": true
+      }
+    },
+    {
+      "file": "control_seed0_pbc_val.npz",
+      "run_id": "control",
+      "seed": 0,
+      "model_type": "control",
+      "class_logits_mode": "soft",
+      "n": 1030,
+      "temperature": 0.7616865437592586,
+      "at_search_bound": false,
+      "ece_before": 0.01352527801272939,
+      "ece_after": 0.0012829322548745083,
+      "nll_before": 0.03538728877902031,
+      "nll_after": 0.027394980192184448,
+      "checkpoint_sha256": "b70993fb5398c4fce8606cde83cbe5d9d09f3a73a42414d3270e2fea2351b947",
+      "git": {
+        "commit": "6bc151486289014c053b7994ad0979ffc4036c39",
+        "dirty": true
+      }
+    },
+    {
+      "file": "control_seed1_pbc_val.npz",
+      "run_id": "control",
+      "seed": 1,
+      "model_type": "control",
+      "class_logits_mode": "soft",
+      "n": 1030,
+      "temperature": 0.7761380082431624,
+      "at_search_bound": false,
+      "ece_before": 0.015032313113073674,
+      "ece_after": 0.002485074811768801,
+      "nll_before": 0.03987779840826988,
+      "nll_after": 0.032316844910383224,
+      "checkpoint_sha256": "e945cccf74ae6bbc39311b87472497676262985edf7549c3691200f78e37da5a",
+      "git": {
+        "commit": "6bc151486289014c053b7994ad0979ffc4036c39",
+        "dirty": true
+      }
+    },
+    {
+      "file": "control_seed2_pbc_val.npz",
+      "run_id": "control",
+      "seed": 2,
+      "model_type": "control",
+      "class_logits_mode": "soft",
+      "n": 1030,
+      "temperature": 0.7312629321761249,
+      "at_search_bound": false,
+      "ece_before": 0.01667580095309657,
+      "ece_after": 0.0018599010786963894,
+      "nll_before": 0.0362912155687809,
+      "nll_after": 0.02602626010775566,
+      "checkpoint_sha256": "17a7f81eb176325783cdf606f6b3f3ce1313cd412eaca0133da356eca6f5751c",
+      "git": {
+        "commit": "6bc151486289014c053b7994ad0979ffc4036c39",
+        "dirty": true
+      }
+    }
+  ]
+}

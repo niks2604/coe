@@ -21,3 +21,6 @@ env/
 # OS
 .DS_Store
 Thumbs.db
+# Post-hoc analysis dumps: per-image target predictions (CLAUDE.md sec 3 amendment).
+# Kept off the public repo; only the ledger and the JSON reports are committed.
+analysis/*.npz

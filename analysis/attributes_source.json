@@ -1,0 +1,1277 @@
+{
+  "domain": "pbc_val",
+  "scope": "Source side only. Nothing here is computed on, or carried to, any target domain.",
+  "checkpoints": [
+    {
+      "file": "bottleneck_seed0_pbc_val.npz",
+      "run_id": "bottleneck",
+      "seed": 0,
+      "model_type": "bottleneck",
+      "n": 1030,
+      "attribute_loss_weight": 1.0,
+      "per_attribute": {
+        "cell_size": {
+          "accuracy": 0.8475728155339806,
+          "balanced_accuracy": 0.8455278056798465,
+          "majority_rate": 0.5475728155339806,
+          "n_values_present": 2,
+          "value_names": [
+            "big",
+            "small"
+          ]
+        },
+        "cell_shape": {
+          "accuracy": 0.941747572815534,
+          "balanced_accuracy": 0.9089182243363609,
+          "majority_rate": 0.7699029126213592,
+          "n_values_present": 2,
+          "value_names": [
+            "round",
+            "irregular"
+          ]
+        },
+        "nucleus_shape": {
+          "accuracy": 0.8009708737864077,
+          "balanced_accuracy": 0.7857133693340069,
+          "majority_rate": 0.30388349514563107,
+          "n_values_present": 6,
+          "value_names": [
+            "segmented-bilobed",
+            "unsegmented-band",
+            "unsegmented-indented",
+            "segmented-multilobed",
+            "unsegmented-round",
+            "irregular"
+          ]
+        },
+        "nuclear_cytoplasmic_ratio": {
+          "accuracy": 0.987378640776699,
+          "balanced_accuracy": 0.970738551888195,
+          "majority_rate": 0.8854368932038835,
+          "n_values_present": 2,
+          "value_names": [
+            "low",
+            "high"
+          ]
+        },
+        "chromatin_density": {
+          "accuracy": 0.9485436893203884,
+          "balanced_accuracy": 0.8390824887855125,
+          "majority_rate": 0.8990291262135922,
+          "n_values_present": 2,
+          "value_names": [
+            "densely",
+            "loosely"
+          ]
+        },
+        "cytoplasm_vacuole": {
+          "accuracy": 0.9796116504854369,
+          "balanced_accuracy": 0.9259868421052632,
+          "majority_rate": 0.9223300970873787,
+          "n_values_present": 2,
+          "value_names": [
+            "no",
+            "yes"
+          ]
+        },
+        "cytoplasm_texture": {
+          "accuracy": 0.9572815533980582,
+          "balanced_accuracy": 0.9348410938654841,
+          "majority_rate": 0.8009708737864077,
+          "n_values_present": 2,
+          "value_names": [
+            "clear",
+            "frosted"
+          ]
+        },
+        "cytoplasm_colour": {
+          "accuracy": 0.9407766990291262,
+          "balanced_accuracy": 0.8600081683096108,
+          "majority_rate": 0.7669902912621359,
+          "n_values_present": 3,
+          "value_names": [
+            "light blue",
+            "blue",
+            "purple blue"
+          ]
+        },
+        "granule_type": {
+          "accuracy": 0.9970873786407767,
+          "balanced_accuracy": 0.9965143715143715,
+          "majority_rate": 0.3233009708737864,
+          "n_values_present": 4,
+          "value_names": [
+            "small",
+            "round",
+            "nil",
+            "coarse"
+          ]
+        },
+        "granule_colour": {
+          "accuracy": 0.9912621359223301,
+          "balanced_accuracy": 0.9857563405797101,
+          "majority_rate": 0.3106796116504854,
+          "n_values_present": 4,
+          "value_names": [
+            "pink",
+            "red",
+            "nil",
+            "purple"
+          ]
+        },
+        "granularity": {
+          "accuracy": 0.9990291262135922,
+          "balanced_accuracy": 0.999353169469599,
+          "majority_rate": 0.7504854368932039,
+          "n_values_present": 2,
+          "value_names": [
+            "yes",
+            "no"
+          ]
+        }
+      },
+      "per_class_mean_attribute": {
+        "neutrophil": {
+          "cell_size": {
+            "big": 0.6131418943405151,
+            "small": 0.386858195066452
+          },
+          "cell_shape": {
+            "round": 0.7847265601158142,
+            "irregular": 0.2152731716632843
+          },
+          "nucleus_shape": {
+            "segmented-bilobed": 0.1889396756887436,
+            "unsegmented-band": 0.6751594543457031,
+            "unsegmented-indented": 0.0005157021223567426,
+            "segmented-multilobed": 0.1305561512708664,
+            "unsegmented-round": 6.979117461014539e-05,
+            "irregular": 0.004759314004331827
+          },
+          "nuclear_cytoplasmic_ratio": {
+            "low": 0.9998463988304138,
+            "high": 0.00015423526929225773
+          },
+          "chromatin_density": {
+            "densely": 0.9891446232795715,
+            "loosely": 0.01085589174181223
+          },
+          "cytoplasm_vacuole": {
+            "no": 0.9622846841812134,
+            "yes": 0.03771578520536423
+          },
+          "cytoplasm_texture": {
+            "clear": 0.9988728761672974,
+            "frosted": 0.0011278713354840875
+          },
+          "cytoplasm_colour": {
+            "light blue": 0.9996294975280762,
+            "blue": 5.5877146223792806e-05,
+            "purple blue": 0.00031522466451860964
+          },
+          "granule_type": {
+            "small": 0.990597665309906,
+            "round": 0.003024135250598192,
+            "nil": 0.001280692988075316,
+            "coarse": 0.005098245572298765
+          },
+          "granule_colour": {
+            "pink": 0.9661539196968079,
+            "red": 0.0030486343894153833,
+            "nil": 0.001674889586865902,
+            "purple": 0.029123220592737198
+          },
+          "granularity": {
+            "yes": 0.9972851276397705,
+            "no": 0.0027152239345014095
+          }
+        },
+        "lymphocyte": {
+          "cell_size": {
+            "big": 0.004995104856789112,
+            "small": 0.9950048923492432
+          },
+          "cell_shape": {
+            "round": 0.6380780339241028,
+            "irregular": 0.361922025680542
+          },
+          "nucleus_shape": {
+            "segmented-bilobed": 0.00018962965987157077,
+            "unsegmented-band": 9.231596777681261e-05,
+            "unsegmented-indented": 0.14221663773059845,
+            "segmented-multilobed": 2.143126584996935e-05,
+            "unsegmented-round": 0.8308779001235962,
+            "irregular": 0.026601998135447502
+          },
+          "nuclear_cytoplasmic_ratio": {
+            "low": 0.033225517719984055,
+            "high": 0.9667744040489197
+          },
+          "chromatin_density": {
+            "densely": 0.9866231679916382,
+            "loosely": 0.013377065770328045
+          },
+          "cytoplasm_vacuole": {
+            "no": 0.9999250173568726,
+            "yes": 7.528461719630286e-05
+          },
+          "cytoplasm_texture": {
+            "clear": 0.3707697093486786,
+            "frosted": 0.6292303204536438
+          },
+          "cytoplasm_colour": {
+            "light blue": 0.023831481114029884,
+            "blue": 0.6509687304496765,
+            "purple blue": 0.32519960403442383
+          },
+          "granule_type": {
+            "small": 4.042411455884576e-05,
+            "round": 6.268979632295668e-06,
+            "nil": 0.9999475479125977,
+            "coarse": 5.9995481933583505e-06
+          },
+          "granule_colour": {
+            "pink": 5.515538578038104e-05,
+            "red": 1.5337316654040478e-05,
+            "nil": 0.9999043941497803,
+            "purple": 2.51500605372712e-05
+          },
+          "granularity": {
+            "yes": 7.728132186457515e-05,
+            "no": 0.9999229907989502
+          }
+        },
+        "monocyte": {
+          "cell_size": {
+            "big": 0.8477007746696472,
+            "small": 0.15229938924312592
+          },
+          "cell_shape": {
+            "round": 0.5150793194770813,
+            "irregular": 0.4849206507205963
+          },
+          "nucleus_shape": {
+            "segmented-bilobed": 0.0007699695997871459,
+            "unsegmented-band": 0.0017937521915882826,
+            "unsegmented-indented": 0.7556939721107483,
+            "segmented-multilobed": 9.494665573583916e-05,
+            "unsegmented-round": 0.06147853657603264,
+            "irregular": 0.18016868829727173
+          },
+          "nuclear_cytoplasmic_ratio": {
+            "low": 0.920604944229126,
+            "high": 0.07939495891332626
+          },
+          "chromatin_density": {
+            "densely": 0.3832332491874695,
+            "loosely": 0.6167670488357544
+          },
+          "cytoplasm_vacuole": {
+            "no": 0.5522565245628357,
+            "yes": 0.4477434456348419
+          },
+          "cytoplasm_texture": {
+            "clear": 0.08993224054574966,
+            "frosted": 0.9100679159164429
+          },
+          "cytoplasm_colour": {
+            "light blue": 0.0804995745420456,
+            "blue": 0.41229355335235596,
+            "purple blue": 0.5072068572044373
+          },
+          "granule_type": {
+            "small": 5.559671626542695e-05,
+            "round": 8.27361782285152e-06,
+            "nil": 0.999933660030365,
+            "coarse": 2.891383701353334e-06
+          },
+          "granule_colour": {
+            "pink": 0.00013881429913453758,
+            "red": 3.2508962704014266e-06,
+            "nil": 0.9998545050621033,
+            "purple": 3.813106559391599e-06
+          },
+          "granularity": {
+            "yes": 4.741427255794406e-05,
+            "no": 0.9999527335166931
+          }
+        },
+        "eosinophil": {
+          "cell_size": {
+            "big": 0.6230273246765137,
+            "small": 0.3769727945327759
+          },
+          "cell_shape": {
+            "round": 0.9038192629814148,
+            "irregular": 0.0961809977889061
+          },
+          "nucleus_shape": {
+            "segmented-bilobed": 0.7375955581665039,
+            "unsegmented-band": 0.07834433019161224,
+            "unsegmented-indented": 0.002433153335005045,
+            "segmented-multilobed": 0.1750326007604599,
+            "unsegmented-round": 0.001890957704745233,
+            "irregular": 0.004703066311776638
+          },
+          "nuclear_cytoplasmic_ratio": {
+            "low": 0.9999662637710571,
+            "high": 3.4078399039572105e-05
+          },
+          "chromatin_density": {
+            "densely": 0.992255449295044,
+            "loosely": 0.007745393551886082
+          },
+          "cytoplasm_vacuole": {
+            "no": 0.9965885281562805,
+            "yes": 0.0034125291276723146
+          },
+          "cytoplasm_texture": {
+            "clear": 0.9999841451644897,
+            "frosted": 1.660022280702833e-05
+          },
+          "cytoplasm_colour": {
+            "light blue": 0.999891996383667,
+            "blue": 0.00010210608888883144,
+            "purple blue": 6.460957592935301e-06
+          },
+          "granule_type": {
+            "small": 0.0011440975358709693,
+            "round": 0.9985141754150391,
+            "nil": 0.00025390979135409,
+            "coarse": 8.844569674693048e-05
+          },
+          "granule_colour": {
+            "pink": 0.0015837971586734056,
+            "red": 0.9979330897331238,
+            "nil": 2.830142511811573e-05,
+            "purple": 0.0004552480240818113
+          },
+          "granularity": {
+            "yes": 0.9999955296516418,
+            "no": 5.009062078897841e-06
+          }
+        },
+        "basophil": {
+          "cell_size": {
+            "big": 0.2858584225177765,
+            "small": 0.7141414284706116
+          },
+          "cell_shape": {
+            "round": 0.9134681820869446,
+            "irregular": 0.08653167635202408
+          },
+          "nucleus_shape": {
+            "segmented-bilobed": 0.22867819666862488,
+            "unsegmented-band": 0.08622531592845917,
+            "unsegmented-indented": 0.020661471411585808,
+            "segmented-multilobed": 0.18934670090675354,
+            "unsegmented-round": 0.022222593426704407,
+            "irregular": 0.45286574959754944
+          },
+          "nuclear_cytoplasmic_ratio": {
+            "low": 0.9968989491462708,
+            "high": 0.00310121919028461
+          },
+          "chromatin_density": {
+            "densely": 0.9999059438705444,
+            "loosely": 9.429042984265834e-05
+          },
+          "cytoplasm_vacuole": {
+            "no": 0.9951395988464355,
+            "yes": 0.004860482178628445
+          },
+          "cytoplasm_texture": {
+            "clear": 0.9978005290031433,
+            "frosted": 0.0021997184958308935
+          },
+          "cytoplasm_colour": {
+            "light blue": 0.9912772178649902,
+            "blue": 0.005815809592604637,
+            "purple blue": 0.0029070251621305943
+          },
+          "granule_type": {
+            "small": 0.0009586946107447147,
+            "round": 7.085682591423392e-05,
+            "nil": 6.840837158961222e-05,
+            "coarse": 0.9989022016525269
+          },
+          "granule_colour": {
+            "pink": 0.0010023084469139576,
+            "red": 0.00010131617455044761,
+            "nil": 5.616835187538527e-05,
+            "purple": 0.99884033203125
+          },
+          "granularity": {
+            "yes": 0.9997128248214722,
+            "no": 0.0002873956982512027
+          }
+        }
+      },
+      "checkpoint_sha256": "6c539cd6f1b946f9e4f4925e60942e473c12a47aca1eb5c94f667e4e5f91a926",
+      "git": {
+        "commit": "6bc151486289014c053b7994ad0979ffc4036c39",
+        "dirty": true
+      }
+    },
+    {
+      "file": "bottleneck_seed1_pbc_val.npz",
+      "run_id": "bottleneck",
+      "seed": 1,
+      "model_type": "bottleneck",
+      "n": 1030,
+      "attribute_loss_weight": 1.0,
+      "per_attribute": {
+        "cell_size": {
+          "accuracy": 0.8446601941747572,
+          "balanced_accuracy": 0.8404445560527196,
+          "majority_rate": 0.5475728155339806,
+          "n_values_present": 2,
+          "value_names": [
+            "big",
+            "small"
+          ]
+        },
+        "cell_shape": {
+          "accuracy": 0.9407766990291262,
+          "balanced_accuracy": 0.9112460825471824,
+          "majority_rate": 0.7699029126213592,
+          "n_values_present": 2,
+          "value_names": [
+            "round",
+            "irregular"
+          ]
+        },
+        "nucleus_shape": {
+          "accuracy": 0.8135922330097087,
+          "balanced_accuracy": 0.8091128372792644,
+          "majority_rate": 0.30388349514563107,
+          "n_values_present": 6,
+          "value_names": [
+            "segmented-bilobed",
+            "unsegmented-band",
+            "unsegmented-indented",
+            "segmented-multilobed",
+            "unsegmented-round",
+            "irregular"
+          ]
+        },
+        "nuclear_cytoplasmic_ratio": {
+          "accuracy": 0.987378640776699,
+          "balanced_accuracy": 0.9633604668450788,
+          "majority_rate": 0.8854368932038835,
+          "n_values_present": 2,
+          "value_names": [
+            "low",
+            "high"
+          ]
+        },
+        "chromatin_density": {
+          "accuracy": 0.945631067961165,
+          "balanced_accuracy": 0.8118562053497259,
+          "majority_rate": 0.8990291262135922,
+          "n_values_present": 2,
+          "value_names": [
+            "densely",
+            "loosely"
+          ]
+        },
+        "cytoplasm_vacuole": {
+          "accuracy": 0.9737864077669903,
+          "balanced_accuracy": 0.8942105263157896,
+          "majority_rate": 0.9223300970873787,
+          "n_values_present": 2,
+          "value_names": [
+            "no",
+            "yes"
+          ]
+        },
+        "cytoplasm_texture": {
+          "accuracy": 0.9592233009708738,
+          "balanced_accuracy": 0.9360532150776053,
+          "majority_rate": 0.8009708737864077,
+          "n_values_present": 2,
+          "value_names": [
+            "clear",
+            "frosted"
+          ]
+        },
+        "cytoplasm_colour": {
+          "accuracy": 0.9466019417475728,
+          "balanced_accuracy": 0.8694449527537547,
+          "majority_rate": 0.7669902912621359,
+          "n_values_present": 3,
+          "value_names": [
+            "light blue",
+            "blue",
+            "purple blue"
+          ]
+        },
+        "granule_type": {
+          "accuracy": 0.9970873786407767,
+          "balanced_accuracy": 0.9965143715143715,
+          "majority_rate": 0.3233009708737864,
+          "n_values_present": 4,
+          "value_names": [
+            "small",
+            "round",
+            "nil",
+            "coarse"
+          ]
+        },
+        "granule_colour": {
+          "accuracy": 0.9922330097087378,
+          "balanced_accuracy": 0.9885982789855072,
+          "majority_rate": 0.3106796116504854,
+          "n_values_present": 4,
+          "value_names": [
+            "pink",
+            "red",
+            "nil",
+            "purple"
+          ]
+        },
+        "granularity": {
+          "accuracy": 1.0,
+          "balanced_accuracy": 1.0,
+          "majority_rate": 0.7504854368932039,
+          "n_values_present": 2,
+          "value_names": [
+            "yes",
+            "no"
+          ]
+        }
+      },
+      "per_class_mean_attribute": {
+        "neutrophil": {
+          "cell_size": {
+            "big": 0.641941487789154,
+            "small": 0.35805821418762207
+          },
+          "cell_shape": {
+            "round": 0.7601141929626465,
+            "irregular": 0.23988594114780426
+          },
+          "nucleus_shape": {
+            "segmented-bilobed": 0.17504554986953735,
+            "unsegmented-band": 0.6790633797645569,
+            "unsegmented-indented": 0.000841836619656533,
+            "segmented-multilobed": 0.13936927914619446,
+            "unsegmented-round": 8.065834845183417e-05,
+            "irregular": 0.005599331110715866
+          },
+          "nuclear_cytoplasmic_ratio": {
+            "low": 0.9995100498199463,
+            "high": 0.0004904325469397008
+          },
+          "chromatin_density": {
+            "densely": 0.9952751398086548,
+            "loosely": 0.004725670907646418
+          },
+          "cytoplasm_vacuole": {
+            "no": 0.9632343649864197,
+            "yes": 0.03676605969667435
+          },
+          "cytoplasm_texture": {
+            "clear": 0.999474823474884,
+            "frosted": 0.0005258135497570038
+          },
+          "cytoplasm_colour": {
+            "light blue": 0.9997056126594543,
+            "blue": 9.345923899672925e-05,
+            "purple blue": 0.00020145111193414778
+          },
+          "granule_type": {
+            "small": 0.9908802509307861,
+            "round": 0.0030136234126985073,
+            "nil": 0.0007705174502916634,
+            "coarse": 0.005336383357644081
+          },
+          "granule_colour": {
+            "pink": 0.960043728351593,
+            "red": 0.0030265632085502148,
+            "nil": 0.0004871179407928139,
+            "purple": 0.03644316643476486
+          },
+          "granularity": {
+            "yes": 0.9987853169441223,
+            "no": 0.0012149992398917675
+          }
+        },
+        "lymphocyte": {
+          "cell_size": {
+            "big": 0.0053826672956347466,
+            "small": 0.9946172833442688
+          },
+          "cell_shape": {
+            "round": 0.6337795853614807,
+            "irregular": 0.36622029542922974
+          },
+          "nucleus_shape": {
+            "segmented-bilobed": 6.499575829366222e-05,
+            "unsegmented-band": 5.5744276323821396e-05,
+            "unsegmented-indented": 0.13432393968105316,
+            "segmented-multilobed": 6.954512355150655e-05,
+            "unsegmented-round": 0.837683379650116,
+            "irregular": 0.027802005410194397
+          },
+          "nuclear_cytoplasmic_ratio": {
+            "low": 0.04665282741189003,
+            "high": 0.9533471465110779
+          },
+          "chromatin_density": {
+            "densely": 0.9896513819694519,
+            "loosely": 0.010348708368837833
+          },
+          "cytoplasm_vacuole": {
+            "no": 0.999854326248169,
+            "yes": 0.00014579067646991462
+          },
+          "cytoplasm_texture": {
+            "clear": 0.38299962878227234,
+            "frosted": 0.6170002818107605
+          },
+          "cytoplasm_colour": {
+            "light blue": 0.03052525967359543,
+            "blue": 0.6444539427757263,
+            "purple blue": 0.32502079010009766
+          },
+          "granule_type": {
+            "small": 2.950135967694223e-05,
+            "round": 9.285182386520319e-06,
+            "nil": 0.9999500513076782,
+            "coarse": 1.1477397492853925e-05
+          },
+          "granule_colour": {
+            "pink": 5.2109873649897054e-05,
+            "red": 1.5050529327709228e-05,
+            "nil": 0.9999194741249084,
+            "purple": 1.3378128642216325e-05
+          },
+          "granularity": {
+            "yes": 5.4800821089884266e-05,
+            "no": 0.9999455809593201
+          }
+        },
+        "monocyte": {
+          "cell_size": {
+            "big": 0.8572245836257935,
+            "small": 0.14277546107769012
+          },
+          "cell_shape": {
+            "round": 0.5206229090690613,
+            "irregular": 0.4793771207332611
+          },
+          "nucleus_shape": {
+            "segmented-bilobed": 0.0004933162126690149,
+            "unsegmented-band": 0.0011364667443558574,
+            "unsegmented-indented": 0.7908767461776733,
+            "segmented-multilobed": 6.845672760391608e-05,
+            "unsegmented-round": 0.046799302101135254,
+            "irregular": 0.16062577068805695
+          },
+          "nuclear_cytoplasmic_ratio": {
+            "low": 0.9265680313110352,
+            "high": 0.07343196868896484
+          },
+          "chromatin_density": {
+            "densely": 0.4190654456615448,
+            "loosely": 0.5809346437454224
+          },
+          "cytoplasm_vacuole": {
+            "no": 0.5629948377609253,
+            "yes": 0.4370051622390747
+          },
+          "cytoplasm_texture": {
+            "clear": 0.09533120691776276,
+            "frosted": 0.9046686291694641
+          },
+          "cytoplasm_colour": {
+            "light blue": 0.06792950630187988,
+            "blue": 0.4472782611846924,
+            "purple blue": 0.48479217290878296
+          },
+          "granule_type": {
+            "small": 5.177159619051963e-05,
+            "round": 1.8035038010566495e-05,
+            "nil": 0.999908983707428,
+            "coarse": 2.1464822566485964e-05
+          },
+          "granule_colour": {
+            "pink": 0.00010539056529523805,
+            "red": 2.030944961006753e-05,
+            "nil": 0.9997238516807556,
+            "purple": 0.00015045638429000974
+          },
+          "granularity": {
+            "yes": 0.0001193679345306009,
+            "no": 0.9998807311058044
+          }
+        },
+        "eosinophil": {
+          "cell_size": {
+            "big": 0.6720176935195923,
+            "small": 0.3279818594455719
+          },
+          "cell_shape": {
+            "round": 0.9093723893165588,
+            "irregular": 0.09062792360782623
+          },
+          "nucleus_shape": {
+            "segmented-bilobed": 0.7499975562095642,
+            "unsegmented-band": 0.06409882009029388,
+            "unsegmented-indented": 0.00518143130466342,
+            "segmented-multilobed": 0.17410622537136078,
+            "unsegmented-round": 0.0012368190800771117,
+            "irregular": 0.005379204172641039
+          },
+          "nuclear_cytoplasmic_ratio": {
+            "low": 0.9999874830245972,
+            "high": 1.2768138731189538e-05
+          },
+          "chromatin_density": {
+            "densely": 0.9951375126838684,
+            "loosely": 0.004863021429628134
+          },
+          "cytoplasm_vacuole": {
+            "no": 0.9992882609367371,
+            "yes": 0.0007123445975594223
+          },
+          "cytoplasm_texture": {
+            "clear": 0.9999851584434509,
+            "frosted": 1.529348264739383e-05
+          },
+          "cytoplasm_colour": {
+            "light blue": 0.9997666478157043,
+            "blue": 0.00022040620387997478,
+            "purple blue": 1.3282536201586481e-05
+          },
+          "granule_type": {
+            "small": 3.8297348510241136e-05,
+            "round": 0.9999209642410278,
+            "nil": 4.0319857362192124e-05,
+            "coarse": 7.61095122925326e-07
+          },
+          "granule_colour": {
+            "pink": 2.684588253032416e-05,
+            "red": 0.9999710321426392,
+            "nil": 1.9743160919460934e-06,
+            "purple": 5.581278514910082e-07
+          },
+          "granularity": {
+            "yes": 0.9999960064888,
+            "no": 4.0851782614481635e-06
+          }
+        },
+        "basophil": {
+          "cell_size": {
+            "big": 0.3149758279323578,
+            "small": 0.6850240230560303
+          },
+          "cell_shape": {
+            "round": 0.900278627872467,
+            "irregular": 0.09972140192985535
+          },
+          "nucleus_shape": {
+            "segmented-bilobed": 0.24442246556282043,
+            "unsegmented-band": 0.07129321247339249,
+            "unsegmented-indented": 0.021800832822918892,
+            "segmented-multilobed": 0.1702171415090561,
+            "unsegmented-round": 0.020423704758286476,
+            "irregular": 0.47184279561042786
+          },
+          "nuclear_cytoplasmic_ratio": {
+            "low": 0.9979973435401917,
+            "high": 0.002002864610403776
+          },
+          "chromatin_density": {
+            "densely": 0.9999632239341736,
+            "loosely": 3.6919482226949185e-05
+          },
+          "cytoplasm_vacuole": {
+            "no": 0.9990278482437134,
+            "yes": 0.0009724848787300289
+          },
+          "cytoplasm_texture": {
+            "clear": 0.9996841549873352,
+            "frosted": 0.0003161070926580578
+          },
+          "cytoplasm_colour": {
+            "light blue": 0.9959810376167297,
+            "blue": 0.0026778618339449167,
+            "purple blue": 0.0013412032276391983
+          },
+          "granule_type": {
+            "small": 0.0016957275802269578,
+            "round": 6.882345041958615e-05,
+            "nil": 4.277862899471074e-06,
+            "coarse": 0.9982314109802246
+          },
+          "granule_colour": {
+            "pink": 8.240738679887727e-05,
+            "red": 7.824601198080927e-05,
+            "nil": 3.3579203773115296e-06,
+            "purple": 0.9998360276222229
+          },
+          "granularity": {
+            "yes": 0.9999868273735046,
+            "no": 1.3373250112636015e-05
+          }
+        }
+      },
+      "checkpoint_sha256": "b1abb3d45446fcd28752107420d6e212475e73181881719cc545a7c6544d4d62",
+      "git": {
+        "commit": "6bc151486289014c053b7994ad0979ffc4036c39",
+        "dirty": true
+      }
+    },
+    {
+      "file": "bottleneck_seed2_pbc_val.npz",
+      "run_id": "bottleneck",
+      "seed": 2,
+      "model_type": "bottleneck",
+      "n": 1030,
+      "attribute_loss_weight": 1.0,
+      "per_attribute": {
+        "cell_size": {
+          "accuracy": 0.8398058252427184,
+          "balanced_accuracy": 0.8347068760843759,
+          "majority_rate": 0.5475728155339806,
+          "n_values_present": 2,
+          "value_names": [
+            "big",
+            "small"
+          ]
+        },
+        "cell_shape": {
+          "accuracy": 0.9475728155339805,
+          "balanced_accuracy": 0.9215764521844622,
+          "majority_rate": 0.7699029126213592,
+          "n_values_present": 2,
+          "value_names": [
+            "round",
+            "irregular"
+          ]
+        },
+        "nucleus_shape": {
+          "accuracy": 0.7990291262135922,
+          "balanced_accuracy": 0.7937151628641911,
+          "majority_rate": 0.30388349514563107,
+          "n_values_present": 6,
+          "value_names": [
+            "segmented-bilobed",
+            "unsegmented-band",
+            "unsegmented-indented",
+            "segmented-multilobed",
+            "unsegmented-round",
+            "irregular"
+          ]
+        },
+        "nuclear_cytoplasmic_ratio": {
+          "accuracy": 0.9854368932038835,
+          "balanced_accuracy": 0.9659530181385667,
+          "majority_rate": 0.8854368932038835,
+          "n_values_present": 2,
+          "value_names": [
+            "low",
+            "high"
+          ]
+        },
+        "chromatin_density": {
+          "accuracy": 0.9495145631067962,
+          "balanced_accuracy": 0.8268192390762585,
+          "majority_rate": 0.8990291262135922,
+          "n_values_present": 2,
+          "value_names": [
+            "densely",
+            "loosely"
+          ]
+        },
+        "cytoplasm_vacuole": {
+          "accuracy": 0.9728155339805825,
+          "balanced_accuracy": 0.916578947368421,
+          "majority_rate": 0.9223300970873787,
+          "n_values_present": 2,
+          "value_names": [
+            "no",
+            "yes"
+          ]
+        },
+        "cytoplasm_texture": {
+          "accuracy": 0.9592233009708738,
+          "balanced_accuracy": 0.9378861788617887,
+          "majority_rate": 0.8009708737864077,
+          "n_values_present": 2,
+          "value_names": [
+            "clear",
+            "frosted"
+          ]
+        },
+        "cytoplasm_colour": {
+          "accuracy": 0.945631067961165,
+          "balanced_accuracy": 0.8729280649504377,
+          "majority_rate": 0.7669902912621359,
+          "n_values_present": 3,
+          "value_names": [
+            "light blue",
+            "blue",
+            "purple blue"
+          ]
+        },
+        "granule_type": {
+          "accuracy": 0.996116504854369,
+          "balanced_accuracy": 0.9957636207636208,
+          "majority_rate": 0.3233009708737864,
+          "n_values_present": 4,
+          "value_names": [
+            "small",
+            "round",
+            "nil",
+            "coarse"
+          ]
+        },
+        "granule_colour": {
+          "accuracy": 0.9922330097087378,
+          "balanced_accuracy": 0.9875679347826087,
+          "majority_rate": 0.3106796116504854,
+          "n_values_present": 4,
+          "value_names": [
+            "pink",
+            "red",
+            "nil",
+            "purple"
+          ]
+        },
+        "granularity": {
+          "accuracy": 1.0,
+          "balanced_accuracy": 1.0,
+          "majority_rate": 0.7504854368932039,
+          "n_values_present": 2,
+          "value_names": [
+            "yes",
+            "no"
+          ]
+        }
+      },
+      "per_class_mean_attribute": {
+        "neutrophil": {
+          "cell_size": {
+            "big": 0.6470308303833008,
+            "small": 0.35296887159347534
+          },
+          "cell_shape": {
+            "round": 0.7607435584068298,
+            "irregular": 0.23925696313381195
+          },
+          "nucleus_shape": {
+            "segmented-bilobed": 0.16848498582839966,
+            "unsegmented-band": 0.6831998825073242,
+            "unsegmented-indented": 0.00043658315553329885,
+            "segmented-multilobed": 0.1436098963022232,
+            "unsegmented-round": 0.00021450873464345932,
+            "irregular": 0.004054273944348097
+          },
+          "nuclear_cytoplasmic_ratio": {
+            "low": 0.9998734593391418,
+            "high": 0.00012725425767712295
+          },
+          "chromatin_density": {
+            "densely": 0.9911221265792847,
+            "loosely": 0.008878217078745365
+          },
+          "cytoplasm_vacuole": {
+            "no": 0.959926426410675,
+            "yes": 0.04007386043667793
+          },
+          "cytoplasm_texture": {
+            "clear": 0.9999226927757263,
+            "frosted": 7.776363781886175e-05
+          },
+          "cytoplasm_colour": {
+            "light blue": 0.9999498128890991,
+            "blue": 1.0381970241724048e-05,
+            "purple blue": 4.039331543026492e-05
+          },
+          "granule_type": {
+            "small": 0.9898219108581543,
+            "round": 0.003054619301110506,
+            "nil": 0.00012422402505762875,
+            "coarse": 0.006999473553150892
+          },
+          "granule_colour": {
+            "pink": 0.9658161997795105,
+            "red": 0.003081024158746004,
+            "nil": 0.00045546292676590383,
+            "purple": 0.030647972598671913
+          },
+          "granularity": {
+            "yes": 0.9995550513267517,
+            "no": 0.0004451286804396659
+          }
+        },
+        "lymphocyte": {
+          "cell_size": {
+            "big": 0.0034155789762735367,
+            "small": 0.9965845942497253
+          },
+          "cell_shape": {
+            "round": 0.6291630864143372,
+            "irregular": 0.3708368241786957
+          },
+          "nucleus_shape": {
+            "segmented-bilobed": 7.570553134428337e-05,
+            "unsegmented-band": 3.8900445360923186e-05,
+            "unsegmented-indented": 0.11383912712335587,
+            "segmented-multilobed": 2.588737515907269e-05,
+            "unsegmented-round": 0.858372151851654,
+            "irregular": 0.027648312970995903
+          },
+          "nuclear_cytoplasmic_ratio": {
+            "low": 0.03145135939121246,
+            "high": 0.9685488343238831
+          },
+          "chromatin_density": {
+            "densely": 0.9930536150932312,
+            "loosely": 0.006946796551346779
+          },
+          "cytoplasm_vacuole": {
+            "no": 0.9999192953109741,
+            "yes": 8.075350342551246e-05
+          },
+          "cytoplasm_texture": {
+            "clear": 0.33695849776268005,
+            "frosted": 0.6630415320396423
+          },
+          "cytoplasm_colour": {
+            "light blue": 0.013395493850111961,
+            "blue": 0.6708810329437256,
+            "purple blue": 0.3157234489917755
+          },
+          "granule_type": {
+            "small": 3.829934576060623e-05,
+            "round": 8.446847459708806e-06,
+            "nil": 0.9999497532844543,
+            "coarse": 3.6827432268182747e-06
+          },
+          "granule_colour": {
+            "pink": 1.865993908722885e-05,
+            "red": 1.1531040399859194e-05,
+            "nil": 0.9999606013298035,
+            "purple": 9.41554390010424e-06
+          },
+          "granularity": {
+            "yes": 3.740330066648312e-05,
+            "no": 0.9999627470970154
+          }
+        },
+        "monocyte": {
+          "cell_size": {
+            "big": 0.8644062876701355,
+            "small": 0.13559402525424957
+          },
+          "cell_shape": {
+            "round": 0.5068668723106384,
+            "irregular": 0.4931330680847168
+          },
+          "nucleus_shape": {
+            "segmented-bilobed": 0.00026705607888288796,
+            "unsegmented-band": 0.001974739832803607,
+            "unsegmented-indented": 0.8063689470291138,
+            "segmented-multilobed": 2.382169259362854e-05,
+            "unsegmented-round": 0.05808322876691818,
+            "irregular": 0.13328224420547485
+          },
+          "nuclear_cytoplasmic_ratio": {
+            "low": 0.9297842979431152,
+            "high": 0.07021588087081909
+          },
+          "chromatin_density": {
+            "densely": 0.4213295578956604,
+            "loosely": 0.5786705613136292
+          },
+          "cytoplasm_vacuole": {
+            "no": 0.5461338758468628,
+            "yes": 0.45386603474617004
+          },
+          "cytoplasm_texture": {
+            "clear": 0.09152022749185562,
+            "frosted": 0.9084799885749817
+          },
+          "cytoplasm_colour": {
+            "light blue": 0.05511745810508728,
+            "blue": 0.45885032415390015,
+            "purple blue": 0.4860321879386902
+          },
+          "granule_type": {
+            "small": 7.038662442937493e-05,
+            "round": 1.2258911738172174e-05,
+            "nil": 0.9999167323112488,
+            "coarse": 1.0965666206175229e-06
+          },
+          "granule_colour": {
+            "pink": 9.196704195346683e-05,
+            "red": 7.764024303469341e-06,
+            "nil": 0.9998980760574341,
+            "purple": 2.4236078388639726e-06
+          },
+          "granularity": {
+            "yes": 5.597318886430003e-05,
+            "no": 0.9999440908432007
+          }
+        },
+        "eosinophil": {
+          "cell_size": {
+            "big": 0.6838474869728088,
+            "small": 0.31615301966667175
+          },
+          "cell_shape": {
+            "round": 0.8973104953765869,
+            "irregular": 0.10268991440534592
+          },
+          "nucleus_shape": {
+            "segmented-bilobed": 0.7389804720878601,
+            "unsegmented-band": 0.0579339973628521,
+            "unsegmented-indented": 0.0064682019874453545,
+            "segmented-multilobed": 0.18989546597003937,
+            "unsegmented-round": 0.0006760901887901127,
+            "irregular": 0.006045963149517775
+          },
+          "nuclear_cytoplasmic_ratio": {
+            "low": 0.9999580979347229,
+            "high": 4.2296505853300914e-05
+          },
+          "chromatin_density": {
+            "densely": 0.9954413175582886,
+            "loosely": 0.004559479188174009
+          },
+          "cytoplasm_vacuole": {
+            "no": 0.9950563311576843,
+            "yes": 0.004944623447954655
+          },
+          "cytoplasm_texture": {
+            "clear": 0.999865710735321,
+            "frosted": 0.00013480425695888698
+          },
+          "cytoplasm_colour": {
+            "light blue": 0.999535322189331,
+            "blue": 0.00018459474085830152,
+            "purple blue": 0.00028097815811634064
+          },
+          "granule_type": {
+            "small": 7.125557021936402e-05,
+            "round": 0.9985567331314087,
+            "nil": 0.0013656632509082556,
+            "coarse": 6.847956228739349e-06
+          },
+          "granule_colour": {
+            "pink": 0.000171811887412332,
+            "red": 0.9992945790290833,
+            "nil": 0.0005299188196659088,
+            "purple": 3.873091372952331e-06
+          },
+          "granularity": {
+            "yes": 0.9997239708900452,
+            "no": 0.0002761951182037592
+          }
+        },
+        "basophil": {
+          "cell_size": {
+            "big": 0.31293562054634094,
+            "small": 0.6870644092559814
+          },
+          "cell_shape": {
+            "round": 0.9219369888305664,
+            "irregular": 0.07806301862001419
+          },
+          "nucleus_shape": {
+            "segmented-bilobed": 0.22817587852478027,
+            "unsegmented-band": 0.07682201266288757,
+            "unsegmented-indented": 0.012896099127829075,
+            "segmented-multilobed": 0.17911694943904877,
+            "unsegmented-round": 0.024456031620502472,
+            "irregular": 0.4785330593585968
+          },
+          "nuclear_cytoplasmic_ratio": {
+            "low": 0.9994065165519714,
+            "high": 0.0005934587097726762
+          },
+          "chromatin_density": {
+            "densely": 0.9998834133148193,
+            "loosely": 0.00011688937956932932
+          },
+          "cytoplasm_vacuole": {
+            "no": 0.991295576095581,
+            "yes": 0.00870454590767622
+          },
+          "cytoplasm_texture": {
+            "clear": 0.9990516304969788,
+            "frosted": 0.000948695233091712
+          },
+          "cytoplasm_colour": {
+            "light blue": 0.9946411848068237,
+            "blue": 0.0032962551340460777,
+            "purple blue": 0.002062499523162842
+          },
+          "granule_type": {
+            "small": 0.00019348904606886208,
+            "round": 1.2887592674815096e-05,
+            "nil": 1.6862106804182986e-06,
+            "coarse": 0.9997920393943787
+          },
+          "granule_colour": {
+            "pink": 0.00011057551455451176,
+            "red": 4.869313124800101e-05,
+            "nil": 3.492574251140468e-06,
+            "purple": 0.9998374581336975
+          },
+          "granularity": {
+            "yes": 0.9999865889549255,
+            "no": 1.3561809282691684e-05
+          }
+        }
+      },
+      "checkpoint_sha256": "3275a3b3a5c8b489d02e31951a1e76abf1f9368b24f359975de4127f36184b13",
+      "git": {
+        "commit": "6bc151486289014c053b7994ad0979ffc4036c39",
+        "dirty": true
+      }
+    }
+  ],
+  "excluded": [
+    {
+      "file": "baseline_seed0_pbc_val.npz",
+      "run_id": "baseline",
+      "seed": 0,
+      "reason": "no attribute heads; the baseline predicts classes directly"
+    },
+    {
+      "file": "baseline_seed1_pbc_val.npz",
+      "run_id": "baseline",
+      "seed": 1,
+      "reason": "no attribute heads; the baseline predicts classes directly"
+    },
+    {
+      "file": "baseline_seed2_pbc_val.npz",
+      "run_id": "baseline",
+      "seed": 2,
+      "reason": "no attribute heads; the baseline predicts classes directly"
+    },
+    {
+      "file": "control_seed0_pbc_val.npz",
+      "run_id": "control",
+      "seed": 0,
+      "reason": "attribute heads are UNINTERPRETABLE: attribute_loss_weight is 0.0, so nothing supervised them"
+    },
+    {
+      "file": "control_seed1_pbc_val.npz",
+      "run_id": "control",
+      "seed": 1,
+      "reason": "attribute heads are UNINTERPRETABLE: attribute_loss_weight is 0.0, so nothing supervised them"
+    },
+    {
+      "file": "control_seed2_pbc_val.npz",
+      "run_id": "control",
+      "seed": 2,
+      "reason": "attribute heads are UNINTERPRETABLE: attribute_loss_weight is 0.0, so nothing supervised them"
+    }
+  ]
+}
